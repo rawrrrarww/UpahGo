@@ -1,0 +1,73 @@
+name: upahgo
+description: "Marketplace pekerjaan informal berbasis AI"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  material_ui: ^1.1.0
+  flutter_riverpod: ^3.5.0
+  go_router: ^18.1.4
+  supabase_flutter: ^2.18.3
+  intl: any
+  google_sign_in: ^7.2.0
+  image_picker: ^1.2.4
+  google_mlkit_text_recognition: ^1.0.3
+  # On-device face check for portfolio photos (F-AI-02).
+  google_mlkit_face_detection: ^1.0.3
+  speech_to_text: ^7.5.0
+  geolocator: ^14.1.2
+  # Offline read of jobs/profile and the chat outbox (PRD Bab 10).
+  sqflite: ^2.4.6
+  path: ^1.9.1
+  # Job location on a map (PRD 11): OpenStreetMap, no API key needed.
+  flutter_map: ^8.4.0
+  latlong2: ^0.10.1
+  # Portfolio PDF and sharing it (F-AI-02).
+  pdf: ^3.13.1
+  share_plus: ^13.3.1
+  # Push notifications (PRD 7.8, AGENTS.md: FCM).
+  firebase_core: ^4.2.0
+  firebase_messaging: ^16.0.3
+  # Voice messages in chat: record and play (PRD 7.3, Bab 10).
+  record: ^6.1.1
+  audioplayers: ^6.5.1
+  # Gemini Live voice: stream the AI's PCM audio as it arrives.
+  flutter_pcm_sound: ^3.3.3
+  # Open the Midtrans Snap payment page in the browser.
+  url_launcher: ^6.3.3
+  webview_flutter: ^4.14.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  generate: true
+
+  assets:
+    - assets/brand/
+    - assets/images/welcome/
+
+  fonts:
+    - family: PlusJakartaSans
+      fonts:
+        - asset: assets/fonts/plus_jakarta_sans/PlusJakartaSans-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/plus_jakarta_sans/PlusJakartaSans-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/plus_jakarta_sans/PlusJakartaSans-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/plus_jakarta_sans/PlusJakartaSans-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/plus_jakarta_sans/PlusJakartaSans-ExtraBold.ttf
+          weight: 800

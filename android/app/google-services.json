@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1083938408349",
+    "project_id": "upahgo-9abd8",
+    "storage_bucket": "upahgo-9abd8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1083938408349:android:274cf6639ca6416ea61174",
+        "android_client_info": {
+          "package_name": "id.upahgo.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCLJCOHu6Uilp2zUg-2BmDIp3Nn22CXw60"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

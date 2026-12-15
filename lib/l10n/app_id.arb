@@ -1,0 +1,1460 @@
+{
+  "@@locale": "id",
+  "appTitle": "UpahGo",
+  "@appTitle": {
+    "description": "App name. Brand, not translated."
+  },
+  "commonRetry": "Coba lagi",
+  "commonContinue": "Lanjut",
+  "commonSignOut": "Keluar",
+  "commonLoading": "Memuat…",
+  "@commonLoading": {
+    "description": "TalkBack label for a loading spinner."
+  },
+  "loadingStatusError": "Data akun belum bisa dimuat.",
+  "welcomeTagline": "Kerja dekat rumah,\nupah pasti dibayar.",
+  "@welcomeTagline": {
+    "description": "Welcome screen headline under the logo."
+  },
+  "welcomePhoneButton": "Masuk dengan nomor HP",
+  "welcomeGoogleButton": "Masuk dengan Google",
+  "welcomeAgeNote": "Khusus 18 tahun ke atas.",
+  "@welcomeAgeNote": {
+    "description": "Short note under the sign-in buttons (BR-01)."
+  },
+  "phoneTitle": "Nomor HP kamu",
+  "phoneFieldLabel": "Nomor HP",
+  "phoneFieldHint": "812 3456 7890",
+  "phoneInvalid": "Nomor HP belum benar. Contoh: 0812 3456 7890",
+  "phoneSendButton": "Kirim kode",
+  "phonePrivacyNote": "Nomor kamu tidak pernah ditampilkan ke orang lain.",
+  "otpTitle": "Masukkan kode",
+  "otpSentTo": "Kode 6 angka dikirim ke {phone}",
+  "@otpSentTo": {
+    "placeholders": {
+      "phone": {
+        "type": "String",
+        "example": "+62 812-3456-7890"
+      }
+    }
+  },
+  "otpFieldLabel": "Kode",
+  "otpInvalidLength": "Kode harus 6 angka.",
+  "otpVerifyButton": "Masuk",
+  "otpResend": "Kirim ulang kode",
+  "otpResendIn": "Kirim ulang dalam {seconds} detik",
+  "@otpResendIn": {
+    "placeholders": {
+      "seconds": {
+        "type": "int",
+        "example": "42"
+      }
+    }
+  },
+  "otpResent": "Kode baru sudah dikirim.",
+  "authErrorCancelled": "Login dibatalkan.",
+  "authErrorInvalidCode": "Kode salah atau sudah kedaluwarsa.",
+  "authErrorTooManyAttempts": "Terlalu sering mencoba. Tunggu sebentar, lalu coba lagi.",
+  "authErrorNetwork": "Internet bermasalah. Coba lagi.",
+  "authErrorUnknown": "Ada masalah. Coba lagi.",
+  "verifyStepLabel": "Langkah {step} dari {total}",
+  "@verifyStepLabel": {
+    "description": "TalkBack label for the progress bar of the KTP flow.",
+    "placeholders": {
+      "step": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "ktpTitle": "Foto KTP kamu",
+  "ktpWhy": "Supaya pemberi kerja dan pekerja sama-sama aman.",
+  "ktpTipLight": "Taruh di tempat terang",
+  "ktpTipFlat": "KTP utuh, tidak terpotong",
+  "ktpTipReadable": "Semua tulisan terbaca",
+  "ktpTakePhoto": "Foto KTP",
+  "ktpReading": "Membaca KTP…",
+  "ktpCameraError": "Kamera tidak bisa dibuka. Coba lagi.",
+  "ktpReadPartial": "Sebagian data belum terbaca. Isi yang kosong, ya.",
+  "reviewTitle": "Cek data KTP",
+  "reviewHint": "Ubah kalau ada yang salah.",
+  "reviewKtpPhotoLabel": "Foto KTP kamu",
+  "@reviewKtpPhotoLabel": {
+    "description": "TalkBack label for the KTP thumbnail."
+  },
+  "reviewRetake": "Foto ulang",
+  "reviewNikLabel": "NIK",
+  "reviewNikError": "NIK harus 16 angka.",
+  "reviewNameLabel": "Nama lengkap",
+  "reviewNameError": "Isi nama sesuai KTP.",
+  "reviewBirthDateLabel": "Tanggal lahir",
+  "reviewBirthDatePick": "Pilih tanggal",
+  "reviewBirthDateError": "Pilih tanggal lahir.",
+  "reviewBirthDateFuture": "Tanggal lahir belum benar.",
+  "selfieTitle": "Foto wajah kamu",
+  "selfieTipFace": "Wajah terlihat jelas",
+  "selfieTipNoMask": "Tanpa masker dan kacamata hitam",
+  "selfieSimulationNote": "Dua foto untuk memastikan wajahmu asli. Pencocokan dengan foto KTP masih simulasi (versi uji coba).",
+  "@selfieSimulationNote": {
+    "description": "Honest label: face match is simulated in the prototype (Langkah 0, no. 13)."
+  },
+  "selfieTakePhoto": "Foto wajah & kirim",
+  "selfieSending": "Mengirim data…",
+  "verifyErrorNikTaken": "NIK ini sudah dipakai akun lain.",
+  "verifyErrorInvalid": "Data belum lengkap. Cek lagi data KTP kamu.",
+  "verifyErrorNetwork": "Internet bermasalah. Coba lagi.",
+  "verifyErrorUnknown": "Data belum terkirim. Coba lagi.",
+  "resultVerifiedTitle": "Akun kamu sudah terverifikasi",
+  "resultVerifiedBody": "Sekarang kamu bisa cari kerja dan pasang lowongan.",
+  "resultPendingTitle": "Data kamu sedang dicek",
+  "resultPendingBody": "Biasanya tidak lama. Sambil menunggu, kamu bisa lihat-lihat lowongan.",
+  "resultRejectedTitle": "Maaf, umur kamu belum 18 tahun",
+  "resultRejectedBody": "UpahGo hanya untuk pengguna 18 tahun ke atas.",
+  "obProgressLabel": "Langkah {step} dari {total}",
+  "@obProgressLabel": {
+    "placeholders": {
+      "step": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "obQName": "Halo! Namamu sudah benar?",
+  "obQNameEmpty": "Halo! Siapa namamu?",
+  "obNameLabel": "Nama",
+  "obQDistrict": "Kamu tinggal di kecamatan dan kota mana?",
+  "obDistrictLabel": "Kecamatan, kota",
+  "obUseLocation": "Pakai lokasiku",
+  "obLocationSaved": "Titik lokasi tersimpan",
+  "obLocationFailed": "Lokasi tidak bisa diambil. Tanpa titik lokasi, jarak lowongan tidak bisa dihitung.",
+  "obQConsent": "Boleh ceritamu diproses layanan AI untuk menyusun profil?",
+  "obConsentDetail": "Yang dikirim hanya jawabanmu tentang kerja dan keahlian. Nama, NIK, nomor HP, dan lokasi dari profilmu tidak ikut dikirim.",
+  "obConsentAccept": "Setuju",
+  "obQExperience": "Ceritakan pekerjaan yang pernah kamu lakukan. Contoh: \"3 tahun jadi ART, bisa masak dan setrika.\"",
+  "obQSkills": "Ini keahlianmu. Ada lagi?",
+  "obQAbout": "Ceritakan sedikit tentang dirimu.",
+  "obQEducation": "Pendidikan terakhirmu apa?",
+  "obQCertification": "Punya sertifikat? Tulis namanya.",
+  "obAnswerLabel": "Tulis di sini",
+  "obAddSkillLabel": "Keahlian lain",
+  "obSend": "Kirim",
+  "obSpeak": "Bicara",
+  "obStopSpeaking": "Selesai",
+  "obSpeechUnavailable": "Suara belum bisa dipakai. Ketik saja, ya.",
+  "obSkip": "Lewati dulu",
+  "obUseForm": "Isi lewat formulir",
+  "obSkipped": "Lewati dulu",
+  "obThinking": "Sedang memahami jawabanmu…",
+  "obNotUnderstood": "Belum tertangkap. Sebutkan pekerjaan atau keahlian, contoh: \"cuci baju, jaga warung\".",
+  "obAiUnavailable": "AI sedang tidak bisa dipakai. Coba lagi atau isi lewat formulir.",
+  "obDailyLimit": "Batas chat hari ini habis. Isi lewat formulir, ya.",
+  "obSkillRequired": "Isi minimal satu keahlian.",
+  "obSaveFailed": "Belum tersimpan. Cek internet, lalu coba lagi.",
+  "obSummaryTitle": "Cek profilmu",
+  "obSummaryName": "Nama",
+  "obSummarySkills": "Keahlian",
+  "obSummaryExperiences": "Pengalaman",
+  "obSummaryNoExperience": "Belum ada.",
+  "obAddExperience": "Tambah pengalaman",
+  "obExperienceTitle": "Pekerjaan",
+  "obExperienceMonths": "Lama (bulan)",
+  "obAddCertification": "Tambah sertifikat",
+  "obSummaryCertifications": "Sertifikat",
+  "obSummaryAbout": "Tentang dirimu",
+  "obSummaryEducation": "Pendidikan",
+  "obAdd": "Tambah",
+  "obCancel": "Batal",
+  "obRemove": "Hapus {item}",
+  "removeConfirmTitle": "Hapus {item}?",
+  "@removeConfirmTitle": {
+    "placeholders": {
+      "item": {"type": "String"}
+    }
+  },
+  "removeSkillBody": "Keahlian ini tidak akan tampil di CV-mu.",
+  "removeExperienceBody": "Pengalaman ini tidak akan tampil di CV-mu.",
+  "removeCertificationBody": "Sertifikat ini tidak akan tampil di profilmu.",
+  "removeConfirm": "Hapus",
+  "@obRemove": {
+    "placeholders": {
+      "item": {
+        "type": "String"
+      }
+    }
+  },
+  "obMonths": "{months} bulan",
+  "@obMonths": {
+    "placeholders": {
+      "months": {
+        "type": "int"
+      }
+    }
+  },
+  "obSave": "Simpan",
+  "obIncomplete": "Isi nama, domisili, dan minimal satu keahlian.",
+  "eduSd": "SD",
+  "eduSmp": "SMP",
+  "eduSmaSmk": "SMA/SMK",
+  "eduD3": "D3",
+  "eduS1": "S1",
+  "eduOther": "Lainnya",
+  "postFab": "Posting",
+  "postTitle": "Posting lowongan",
+  "postDescribe": "Ceritakan pekerjaan yang kamu butuhkan.",
+  "postExample": "Contoh: \"Butuh 2 orang cuci piring di warung, Sabtu jam 10 sampai 4 sore, Rp 100.000 per orang.\"",
+  "postUseAi": "Susun lowongan",
+  "postHowTitle": "Mau buat lowongan dengan cara apa?",
+  "postHowBody": "Pilih yang paling mudah untukmu. Kamu tetap bisa mengecek dan mengubah semuanya sebelum diposting.",
+  "postAiChoiceBody": "Ceritakan dengan suara, AI menyusun lowongannya.",
+  "postFormChoiceBody": "Isi sendiri judul, waktu, tempat, dan upah.",
+  "postSectionJob": "Pekerjaan",
+  "postSectionPlaceTime": "Tempat dan waktu",
+  "postSectionWage": "Pekerja dan upah",
+  "postSectionDetail": "Tugas dan syarat",
+  "postConsent": "Boleh ceritamu diproses layanan AI untuk menyusun lowongan?",
+  "postConsentDetail": "Yang dikirim hanya cerita yang kamu tulis di sini. Jangan tulis nomor HP.",
+  "postNeedVerified": "Akunmu belum terverifikasi. Kamu bisa posting setelah data KTP disetujui.",
+  "postThinking": "Sedang memahami ceritamu…",
+  "postAiNothing": "Belum tertangkap. Tulis jenis pekerjaannya, atau isi lewat formulir.",
+  "postPreview": "Cek lowongan",
+  "postSubmit": "Posting saja",
+  "postIncomplete": "Lengkapi dulu: {fields}.",
+  "@postIncomplete": {
+    "placeholders": {
+      "fields": {
+        "type": "String"
+      }
+    }
+  },
+  "postGreenHint": "Sepertinya ini pekerjaan Hijau ({category}). Pilih kalau cocok.",
+  "@postGreenHint": {
+    "placeholders": {
+      "category": {
+        "type": "String"
+      }
+    }
+  },
+  "postTotal": "Total: {total}",
+  "@postTotal": {
+    "placeholders": {
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "postRejected": "Lowongan ditolak: pelamar tidak boleh diminta membayar apa pun.",
+  "postHeldTitle": "Lowongan sedang dicek",
+  "postHeldBody": "Ada kata yang perlu diperiksa admin. Lowongan tampil setelah disetujui.",
+  "postDoneTitle": "Lowongan sudah tayang",
+  "postDoneBody": "Pekerja di sekitar bisa melihat dan melamar.",
+  "postRestricted": "Kamu sedang tidak bisa posting karena beberapa pembayaran tidak diselesaikan.",
+  "postStartPast": "Waktu mulai sudah lewat. Pilih waktu lain.",
+  "postFailed": "Belum terkirim. Cek internet, lalu coba lagi.",
+  "postBackHome": "Selesai",
+  "fieldTitle": "Judul",
+  "fieldCategory": "Kategori",
+  "fieldLocation": "Lokasi kerja",
+  "fieldAddress": "Alamat lengkap",
+  "fieldDistrict": "Kecamatan, kota",
+  "fieldPoint": "Pakai lokasiku sebagai titik kerja",
+  "fieldPointNote": "Tekan saat kamu ada di tempat kerja.",
+  "fieldWorkers": "Jumlah pekerja",
+  "fieldResponsibilities": "Tugas (satu per baris)",
+  "fieldQualifications": "Syarat (opsional)",
+  "fieldDescription": "Deskripsi (opsional)",
+  "fieldJobType": "Jenis kerja",
+  "jobTypeDaily": "Harian",
+  "jobTypeContract": "Kontrak",
+  "fieldDates": "Tanggal",
+  "fieldStartDate": "Mulai",
+  "fieldEndDate": "Selesai",
+  "fieldHours": "Jam kerja",
+  "fieldStartTime": "Jam mulai",
+  "fieldEndTime": "Jam selesai",
+  "fieldWage": "Upah per orang",
+  "fieldChoose": "Pilih",
+  "catHouseholdCleaning": "Bersih rumah",
+  "catCooking": "Masak",
+  "catChildcare": "Jaga anak",
+  "catElderlyCare": "Dampingi lansia",
+  "catLaundry": "Laundry",
+  "catShopAssistant": "Jaga toko",
+  "catEventHelper": "Bantu acara",
+  "catMovingLabor": "Angkat barang",
+  "catConstructionPainting": "Tukang & cat",
+  "catWasteManagement": "Kelola sampah",
+  "catRepairService": "Servis & reparasi",
+  "catComposting": "Kompos",
+  "catGreening": "Penghijauan",
+  "catUrbanFarming": "Kebun kota",
+  "catEnvironmentCleanup": "Bersih lingkungan",
+  "catOther": "Lainnya",
+  "greenLabel": "Hijau",
+  "commonLoadError": "Belum bisa dimuat. Cek internetmu.",
+  "navHome": "Beranda",
+  "navWork": "Kerjaku",
+  "navChat": "Chat",
+  "navProfile": "Profil",
+  "homeForYou": "Untukmu",
+  "homeSearch": "Cari kerja",
+  "homeRecommended": "Rekomendasi untukmu",
+  "homeRecommendedHint": "Cocok dengan keahlian dan pengalamanmu",
+  "homeAllJobs": "Semua lowongan",
+  "homeCategories": "Kategori",
+  "matchShortTag": "Cocok",
+  "homeEmpty": "Belum ada lowongan di sini",
+  "radiusKm": "Jarak {km} km",
+  "radiusFilter": "Jarak",
+  "chatHint": "Ketik pesan",
+  "chatToday": "Hari ini",
+  "chatYesterday": "Kemarin",
+  "chatSearchName": "Cari nama",
+  "chatSearchMessages": "Cari pesan",
+  "chatSearchClose": "Tutup pencarian",
+  "chatNoName": "Nama tidak ditemukan.",
+  "chatNoMessage": "Pesan tidak ditemukan.",
+  "chatSent": "Terkirim",
+  "chatRead": "Dibaca",
+  "profilePhotoLabel": "Foto profil",
+  "profilePhotoChange": "Ubah foto profil",
+  "profilePhotoFailed": "Foto gagal disimpan. Coba lagi.",
+  "radiusAny": "Semua jarak",
+  "@radiusKm": {
+    "placeholders": {
+      "km": {
+        "type": "int"
+      }
+    }
+  },
+  "jobWage": "{wage} / orang",
+  "@jobWage": {
+    "placeholders": {
+      "wage": {
+        "type": "String"
+      }
+    }
+  },
+  "jobDistanceKm": "{km} km",
+  "@jobDistanceKm": {
+    "placeholders": {
+      "km": {
+        "type": "String"
+      }
+    }
+  },
+  "jobDistanceUnknown": "jarak belum diketahui",
+  "jobSlots": "{left} dari {total} slot kosong",
+  "jobDetailsTitle": "Detail pekerjaan",
+  "jobNotMatched": "Belum sesuai pengalamanmu",
+  "slotBanner": "Kuota tersisa: {left} dari {total}",
+  "@slotBanner": {"placeholders": {"left": {"type": "int"}, "total": {"type": "int"}}},
+  "@jobSlots": {
+    "placeholders": {
+      "left": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "jobTasks": "Tugas",
+  "jobRequirements": "Syarat",
+  "jobNotInterested": "Tidak tertarik",
+  "jobGone": "Lowongan ini sudah tidak tersedia.",
+  "reasonSkill": "Cocok: {skill}",
+  "@reasonSkill": {
+    "placeholders": {
+      "skill": {
+        "type": "String"
+      }
+    }
+  },
+  "reasonExperience": "Sesuai pengalamanmu",
+  "profileEdit": "Ubah profil",
+  "errNotVerified": "Akunmu belum terverifikasi.",
+  "errJobClosed": "Lowongan ini sudah ditutup.",
+  "errAlreadyApplied": "Kamu sudah melamar lowongan ini.",
+  "errWageNotConfirmed": "Pelamar belum menyetujui upah baru.",
+  "errSlotsFull": "Slot sudah penuh.",
+  "errNotAllowed": "Tindakan ini tidak bisa dilakukan karena status lowongannya sudah berubah. Muat ulang halaman untuk melihat status terbaru.",
+  "errChatNotOpen": "Kamu belum bisa memulai chat karena lowongan ini sudah tidak menerima pelamar. Tunggu pemberi kerja mengirim chat lebih dulu, lalu balas dari menu Chat.",
+  "errServerRefused": "Permintaan ini ditolak sistem, bukan karena internet. Muat ulang halaman lalu coba lagi.",
+  "appSubmitted": "Lamaran terkirim",
+  "appAccepted": "Diterima",
+  "appRejected": "Belum diterima",
+  "appWithdrawn": "Dibatalkan",
+  "jobStatusDraft": "Draf",
+  "jobStatusOpen": "Dibuka",
+  "jobStatusAwaiting": "Menunggu pembayaran",
+  "jobStatusInProgress": "Berjalan",
+  "jobStatusCompleted": "Selesai",
+  "jobStatusCancelled": "Dibatalkan",
+  "jobStatusExpired": "Kedaluwarsa",
+  "applyButton": "Lamar",
+  "applyWithdraw": "Batalkan lamaran",
+  "cvTitle": "CV kamu",
+  "cvSummary": "Berdomisili di {district}. Memiliki keahlian di bidang {skills}.",
+  "@cvSummary": {
+    "placeholders": {
+      "district": {
+        "type": "String"
+      },
+      "skills": {
+        "type": "String"
+      }
+    }
+  },
+  "applyAgreeWage": "Dengan mengirim, kamu setuju upah {wage} per orang.",
+  "@applyAgreeWage": {
+    "placeholders": {
+      "wage": {
+        "type": "String"
+      }
+    }
+  },
+  "applySend": "Kirim lamaran",
+  "applyConfirmTitle": "Kirim lamaran?",
+  "applyConfirmBody": "Lamaran untuk {title} dikirim dengan upah {wage}. Pastikan CV-mu sudah benar.",
+  "@applyConfirmBody": {
+    "placeholders": {
+      "title": {"type": "String"},
+      "wage": {"type": "String"}
+    }
+  },
+  "applyNeedSummary": "Tulis ringkasan diri minimal {min} huruf.",
+  "@applyNeedSummary": {
+    "placeholders": {
+      "min": {"type": "int"}
+    }
+  },
+  "applyNeedSkill": "Tambahkan minimal satu keahlian sebelum melamar.",
+  "applyAgreeOwnWage": "Upah hasil nego kamu: {wage}. Dengan mengirim, kamu setuju upah ini.",
+  "@applyAgreeOwnWage": {
+    "placeholders": {
+      "wage": {"type": "String"}
+    }
+  },
+  "wageChanged": "Upah berubah jadi {wage}. Setuju?",
+  "@wageChanged": {
+    "placeholders": {
+      "wage": {
+        "type": "String"
+      }
+    }
+  },
+  "wageAgree": "Setuju upah baru",
+  "wageDecline": "Tidak setuju",
+  "wageNeedsAnswer": "Upah berubah, jawab dulu",
+  "wageWaiting": "Menunggu persetujuan upah baru",
+  "workApplied": "Lamaranku",
+  "workPosted": "Lowonganku",
+  "workInvites": "Undangan",
+  "viewApplicants": "Lihat pelamar",
+  "manageJobButton": "Kelola pekerjaan",
+  "myReviews": "Ulasan saya",
+  "ratingLabel": "Rating {rating}",
+  "@ratingLabel": {"placeholders": {"rating": {"type": "String"}}},
+  "homeBalance": "Saldo UpahGo",
+  "homeDone": "Pekerjaan selesai",
+  "workNoApplications": "Belum ada lamaran. Cari kerja di Beranda.",
+  "workNoJobs": "Belum ada lowongan. Tekan Posting di Beranda.",
+  "workFilterEmpty": "Tidak ada yang cocok dengan filter ini.",
+  "filterAll": "Semua",
+  "filterInProcess": "Diproses",
+  "filterRunning": "Berjalan",
+  "filterDone": "Selesai",
+  "filterClosed": "Ditolak/Batal",
+  "filterAwaitingPayment": "Menunggu bayar",
+  "workersNeeded": "Butuh {count} pekerja",
+  "@workersNeeded": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "stageAccepted": "Diterima, menunggu pembayaran",
+  "stageWorking": "Upah aman, siap bekerja",
+  "stagePaidOut": "Selesai, upah masuk saldo",
+  "applicantsTitle": "Pelamar",
+  "manageJobTitle": "Kelola pekerjaan",
+  "manageWageSafe": "Upah sudah dibayar dan disimpan aman oleh UpahGo. Upah baru dikirim ke pekerja setelah pekerjaan selesai.",
+  "applicantsCount": "{count} orang",
+  "@applicantsCount": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "jobSlotsFilled": "{filled} dari {total} pekerja diterima",
+  "@jobSlotsFilled": {
+    "placeholders": {
+      "filled": {"type": "int"},
+      "total": {"type": "int"}
+    }
+  },
+  "appNew": "Baru",
+  "applicantAcceptTitle": "Terima {name}?",
+  "@applicantAcceptTitle": {
+    "placeholders": {
+      "name": {"type": "String"}
+    }
+  },
+  "applicantAcceptBody": "{name} akan bekerja di lowongan ini dengan upah {wage}.",
+  "@applicantAcceptBody": {
+    "placeholders": {
+      "name": {"type": "String"},
+      "wage": {"type": "String"}
+    }
+  },
+  "applicantRejectTitle": "Tolak {name}?",
+  "@applicantRejectTitle": {
+    "placeholders": {
+      "name": {"type": "String"}
+    }
+  },
+  "applicantRejectBody": "Lamaran {name} ditolak dan tidak bisa diterima lagi.",
+  "@applicantRejectBody": {
+    "placeholders": {
+      "name": {"type": "String"}
+    }
+  },
+  "noShowNotYet": "Pekerja tidak hadir baru bisa dilaporkan setelah jam mulai kerja ({time}).",
+  "@noShowNotYet": {
+    "placeholders": {
+      "time": {"type": "String"}
+    }
+  },
+  "applicantsEmpty": "Belum ada pelamar.",
+  "applicantAccept": "Terima",
+  "applicantReject": "Tolak",
+  "orderRecommended": "Paling cocok",
+  "orderNearest": "Terdekat",
+  "orderRating": "Rating",
+  "reasonMonths": "{months} bulan pengalaman",
+  "@reasonMonths": {
+    "placeholders": {
+      "months": {
+        "type": "int"
+      }
+    }
+  },
+  "reasonCompleted": "{count} kerja selesai",
+  "@reasonCompleted": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "chatEmpty": "Belum ada chat.",
+  "chatFilterAll": "Semua",
+  "chatFilterUnread": "Belum dibaca",
+  "chatNoUnread": "Semua chat sudah dibaca.",
+  "chatUnreadLabel": "Ada pesan baru",
+  "chatSafety": "Jangan transfer uang di luar aplikasi.",
+  "offerButton": "Nego upah",
+  "offerPending": "Menunggu jawaban",
+  "offerAccepted": "Diterima",
+  "offerRejected": "Ditolak",
+  "offerClosed": "Nego ditutup, lowongan sudah penuh",
+  "offerAcceptHint": "Upah baru hanya berlaku untuk pelamar ini. Pelamar lain tetap dengan upah awal.",
+  "chatOffPlatformWarning": "Hati-hati: jangan bayar atau pindah chat di luar UpahGo. Upah aman hanya lewat aplikasi.",
+  "profileStatusVerified": "Akun terverifikasi",
+  "profileStatusPending": "Data KTP sedang dicek",
+  "profileStatusRejected": "Verifikasi ditolak",
+  "profileStatusUnverified": "Akun belum terverifikasi",
+  "profileNoReviews": "Belum ada ulasan",
+  "profileRating": "Rating {rating} ({count} ulasan)",
+  "@profileRating": {
+    "placeholders": {
+      "rating": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "profileJobsCompleted": "{count} pekerjaan selesai",
+  "@profileJobsCompleted": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "profileGreenContributor": "Kontributor Hijau • {count} pekerjaan",
+  "@profileGreenContributor": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "profileGreenInterest": "Minat pekerjaan Hijau",
+  "profileGreenInterestHint": "Lowongan Hijau tampil lebih atas di Untukmu.",
+  "profileStatsFailed": "Data profil belum termuat.",
+  "profileSaveFailed": "Belum tersimpan. Cek internet, lalu coba lagi.",
+  "editTitle": "Ubah lowongan",
+  "editSave": "Simpan perubahan",
+  "editDoneTitle": "Perubahan tersimpan",
+  "editDoneBody": "Lowongan sudah diperbarui.",
+  "editNotEditable": "Lowongan ini tidak bisa diubah lagi karena sudah menunggu pembayaran atau ditutup.",
+  "editWorkersBelowAccepted": "Jumlah pekerja tidak boleh kurang dari pekerja yang sudah diterima.",
+  "editWageHint": "Kalau upah diubah, pelamar perlu setuju lagi dengan upah baru.",
+  "trustCancel": "Batal",
+  "crewTitle": "Pekerja",
+  "completeHint": "Tekan Pekerjaan Selesai setelah pekerja selesai, sebaiknya di lokasi kerja.",
+  "completeButton": "Pekerjaan Selesai",
+  "completeAllButton": "Semua pekerjaan selesai",
+  "completeConfirmTitle": "Pekerjaan sudah selesai?",
+  "completeConfirmBody": "Upah langsung masuk ke saldo pekerja dan tidak bisa dibatalkan.",
+  "workStatusWaiting": "Menunggu pembayaran",
+  "workStatusWorking": "Sedang bekerja",
+  "workStatusClaimed": "Klaim tidak hadir sedang diproses",
+  "workStatusReleased": "Selesai, upah sudah masuk saldo",
+  "workStatusRefunded": "Upah dikembalikan",
+  "reviewButton": "Beri ulasan",
+  "reviewEmployerButton": "Ulas pemberi kerja",
+  "reviewDone": "Ulasan sudah dikirim",
+  "reviewComment": "Komentar (boleh kosong)",
+  "reviewVisibility": "Ulasan tampil setelah kalian berdua mengulas, atau setelah 7 hari.",
+  "reviewSend": "Kirim ulasan",
+  "reportJob": "Laporkan lowongan",
+  "reportUser": "Laporkan pengguna",
+  "reportTitle": "Laporkan",
+  "reportPickCategory": "Pilih masalahnya:",
+  "reportFraud": "Penipuan",
+  "reportMoneyRequest": "Minta uang",
+  "reportHarassment": "Pelecehan",
+  "reportIllegalWork": "Pekerjaan ilegal",
+  "reportChildLabor": "Pekerja anak",
+  "reportFakeIdentity": "Identitas palsu",
+  "reportWageMismatch": "Upah tidak sesuai",
+  "reportWageNotReleased": "Upah tidak dicairkan",
+  "reportGreenMislabel": "Salah label Hijau",
+  "reportOther": "Lainnya",
+  "reportDescription": "Ceritakan yang terjadi (boleh kosong)",
+  "reportAddPhoto": "Tambah foto bukti",
+  "reportPhoto": "Foto",
+  "reportSend": "Kirim laporan",
+  "reportSent": "Laporan terkirim. Admin akan meninjau.",
+  "errAlreadyReviewed": "Kamu sudah memberi ulasan.",
+  "errPaymentNotPaid": "Upah belum dibayar, jadi belum bisa diselesaikan.",
+  "errNotReleasable": "Pekerjaan ini belum bisa diselesaikan.",
+  "reviewDialogTitle": "Ulas {name}",
+  "@reviewDialogTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "reviewStars": "{count} bintang",
+  "@reviewStars": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "cancelJobButton": "Batalkan lowongan",
+  "cancelJobConfirmTitle": "Batalkan lowongan ini?",
+  "cancelJobConfirmBody": "Lowongan ditutup dan pelamar tidak bisa melamar lagi. Lowongan yang sudah dibayar tidak bisa dibatalkan.",
+  "noShowButton": "Pekerja tidak hadir",
+  "noShowConfirmBody": "Upah pekerja ini ditahan dulu. Pekerja punya 24 jam untuk membantah. Kalau tidak dibantah, upahnya kembali ke saldo kamu.",
+  "noShowRebutted": "Bantahanmu sudah terkirim. Admin akan memutuskan.",
+  "noShowClosed": "Klaim tidak hadir sudah diputuskan.",
+  "noShowRebutButton": "Bantah klaim",
+  "noShowRebutHint": "Ceritakan bahwa kamu hadir, misalnya jam datang",
+  "noShowRebutSend": "Kirim bantahan",
+  "walletTitle": "Saldo UpahGo",
+  "walletBalance": "Saldo",
+  "walletWithdraw": "Tarik saldo",
+  "walletHistory": "Riwayat",
+  "walletHistoryTitle": "Riwayat transaksi",
+  "walletBalanceFailed": "Saldo belum termuat.",
+  "walletEmpty": "Belum ada transaksi.",
+  "walletHistoryFailed": "Riwayat belum termuat.",
+  "walletWage": "Upah masuk",
+  "walletRefund": "Uang kembali",
+  "walletPayout": "Penarikan",
+  "walletPayoutReversal": "Penarikan dibatalkan",
+  "walletBank": "Bank",
+  "walletEwallet": "Dompet digital",
+  "walletAmount": "Jumlah",
+  "walletAccountBank": "Nomor rekening",
+  "walletAccountEwallet": "Nomor dompet digital",
+  "walletName": "Nama pemilik",
+  "walletNameHint": "Harus sama dengan nama di KTP.",
+  "walletSimulated": "Versi uji coba: penarikan masih simulasi.",
+  "walletNameMismatch": "Nama pemilik harus sama dengan nama di KTP.",
+  "walletInsufficient": "Saldo tidak cukup.",
+  "profileJobTypes": "Jenis kerja yang dicari",
+  "myDataTitle": "Data saya",
+  "myDataIntro": "Ini data kamu yang disimpan UpahGo. Kamu bisa mengubahnya atau menghapus akun.",
+  "myDataEmpty": "Belum diisi",
+  "myDataName": "Nama",
+  "myDataDistrict": "Domisili",
+  "myDataAbout": "Tentang saya",
+  "myDataEducation": "Pendidikan",
+  "myDataSkills": "Keahlian",
+  "myDataExperiences": "Pengalaman",
+  "myDataCertifications": "Sertifikat",
+  "myDataKtp": "KTP",
+  "myDataKtpValue": "NIK disimpan sebagai kode acak. Foto KTP dan selfie dihapus setelah verifikasi selesai.",
+  "deleteTitle": "Hapus akun",
+  "deleteExplain": "Data pribadimu dihapus dan kamu tidak bisa masuk lagi. Riwayat transaksi tetap disimpan tanpa namamu.",
+  "deleteButton": "Hapus akun",
+  "deleteConfirmTitle": "Yakin hapus akun?",
+  "deleteConfirmBody": "Ini tidak bisa dibatalkan.",
+  "deleteBlockedBalance": "Tarik dulu semua saldo sebelum menghapus akun.",
+  "deleteBlockedWork": "Selesaikan dulu pekerjaan yang sedang berjalan.",
+  "errNotClaimable": "Klaim belum bisa diajukan untuk pekerja ini.",
+  "errRebuttalClosed": "Waktu membantah sudah habis.",
+  "errNotCancellable": "Lowongan yang sudah dibayar tidak bisa dibatalkan.",
+  "noShowConfirmTitle": "{name} tidak hadir?",
+  "@noShowConfirmTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "noShowWorkerNotice": "Pemberi kerja bilang kamu tidak hadir. Kalau kamu hadir, bantah sebelum {date} jam {time}. Kalau tidak, upah kembali ke pemberi kerja.",
+  "@noShowWorkerNotice": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "noShowPhotos": "{count} foto bukti",
+  "@noShowPhotos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "walletMinimum": "Minimal penarikan {amount}.",
+  "@walletMinimum": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "walletAmountHint": "Minimal {min}, maksimal {max}",
+  "@walletAmountHint": {
+    "placeholders": {
+      "min": {
+        "type": "String"
+      },
+      "max": {
+        "type": "String"
+      }
+    }
+  },
+  "consentDetail": "Foto KTP dan selfie dipakai hanya untuk cek identitas dan umur 18+. NIK disimpan sebagai kode acak, dan foto dihapus setelah verifikasi selesai. Data profilmu dipakai untuk mencocokkan pekerjaan. Kamu bisa melihat, mengubah, atau menghapus datamu kapan saja di menu Data saya.",
+  "consentAgree": "Saya setuju data saya diproses seperti di atas.",
+  "reviewsShow": "Lihat ulasan",
+  "walletPayment": "Bayar upah",
+  "reviewsOf": "Ulasan untuk {name}",
+  "@reviewsOf": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "payTitle": "Bayar upah",
+  "payButton": "Bayar upah",
+  "payNeeded": "Semua pekerja sudah diterima. Bayar upah supaya pekerjaan bisa dimulai.",
+  "payTotal": "Total upah",
+  "payChooseMethod": "Pilih cara bayar",
+  "payOpenFailed": "Aplikasi pembayaran belum bisa dibuka. Pilih cara bayar lain.",
+  "payClosePage": "Tutup halaman bayar",
+  "payHow": "Pilih cara bayar: QRIS, dompet digital, transfer bank, atau minimarket.",
+  "payOnce": "Link bayar hanya berlaku sekali. Kalau waktunya habis, lowongan dibatalkan.",
+  "payDoneButton": "Kelola pekerjaan",
+  "payPaidTitle": "Pembayaran berhasil",
+  "payPaidBody": "Upah disimpan aman sampai pekerjaan selesai. Pekerja sudah diberi tahu.",
+  "payExpiredTitle": "Waktu bayar habis",
+  "payExpiredBody": "Upah tidak dibayar dalam 60 menit, jadi lowongan dibatalkan dan pekerja diberi tahu.",
+  "payWageSafe": "Upah sudah dibayar dan disimpan aman. Kamu bisa mulai bekerja.",
+  "notifTitle": "Notifikasi",
+  "notifEmpty": "Belum ada notifikasi.",
+  "notifChatMessage": "Ada pesan baru.",
+  "notifOfferAccepted": "Tawaran upahmu diterima.",
+  "notifOfferRejected": "Tawaran upahmu ditolak.",
+  "notifReviewReceived": "Kamu mendapat ulasan baru.",
+  "notifReportResolved": "Laporanmu sudah ditinjau admin.",
+  "notifVerificationApproved": "KTP kamu sudah diverifikasi. Sekarang kamu bisa melamar dan memasang lowongan.",
+  "notifVerificationRejected": "Verifikasi KTP kamu ditolak admin.",
+  "adminTitle": "Admin",
+  "adminTabVerify": "Verifikasi",
+  "adminTabJobs": "Lowongan",
+  "adminTabReports": "Laporan",
+  "adminTabClaims": "Sengketa",
+  "adminTabMetrics": "Metrik",
+  "adminTabDashboard": "Dashboard",
+  "adminTabUsers": "Pengguna",
+  "adminNeedsAction": "Perlu ditindak",
+  "adminOverview": "Ringkasan",
+  "adminMetricUsersTotal": "Semua pengguna",
+  "adminMetricSuspended": "Akun ditangguhkan",
+  "adminMetricOpen": "Lowongan dibuka",
+  "adminMetricWageTotal": "Upah dibayar lewat UpahGo",
+  "adminSearchUsers": "Cari nama atau kecamatan",
+  "adminUserLine": "{posted} lowongan \u2022 {applied} lamaran \u2022 {done} selesai",
+  "@adminUserLine": {
+    "placeholders": {
+      "posted": {"type": "int"},
+      "applied": {"type": "int"},
+      "done": {"type": "int"}
+    }
+  },
+  "adminStatusSuspended": "Ditangguhkan",
+  "adminStatusPending": "Perlu ditinjau",
+  "adminStatusUnverified": "Belum verifikasi",
+  "adminActivate": "Aktifkan",
+  "adminSuspendTitle": "Tangguhkan {name}?",
+  "@adminSuspendTitle": {
+    "placeholders": {
+      "name": {"type": "String"}
+    }
+  },
+  "adminSuspendBody": "Akun ini tidak bisa posting, melamar, atau chat sampai diaktifkan lagi.",
+  "adminActivateTitle": "Aktifkan {name}?",
+  "@adminActivateTitle": {
+    "placeholders": {
+      "name": {"type": "String"}
+    }
+  },
+  "adminActivateBody": "Akun ini bisa dipakai lagi seperti biasa.",
+  "adminEmpty": "Tidak ada yang perlu ditinjau.",
+  "adminKtpPhoto": "Foto KTP",
+  "adminSelfie": "Selfie",
+  "adminApprove": "Setujui",
+  "adminReject": "Tolak",
+  "adminActionNone": "Abaikan",
+  "adminActionWarning": "Peringatan",
+  "adminActionHide": "Sembunyikan",
+  "adminActionSuspend": "Tangguhkan",
+  "adminActionBan": "Blokir",
+  "adminClaimForWorker": "Pekerja hadir (upah cair)",
+  "adminClaimForEmployer": "Pekerja tidak hadir (upah kembali)",
+  "adminMetricUsers": "Pengguna terverifikasi",
+  "adminMetricPosted": "Lowongan diposting",
+  "adminMetricFilled": "Lowongan terisi",
+  "adminMetricGreenFilled": "Lowongan Hijau terisi",
+  "adminMetricGreenWorkers": "Pekerja pernah kerja Hijau",
+  "adminMetricPaid": "Pembayaran berhasil",
+  "adminMetricExpired": "QRIS kedaluwarsa",
+  "adminMetricClaims": "Klaim tidak hadir",
+  "adminMetricReports": "Laporan masuk",
+  "adminMetricReports48h": "Laporan selesai dalam 48 jam",
+  "adminMetricRating": "Rating rata-rata",
+  "errApplyRestricted": "Kamu sementara tidak bisa melamar karena beberapa kali tidak hadir.",
+  "errNotAdmin": "Hanya admin yang bisa melakukan ini.",
+  "errNotAwaitingPayment": "Lowongan ini belum atau tidak lagi menunggu pembayaran.",
+  "payCountdown": "Sisa waktu {time}",
+  "@payCountdown": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "notifApplicationNew": "Pelamar baru di {title}.",
+  "@notifApplicationNew": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "notifApplicationAccepted": "Kamu diterima di {title}.",
+  "@notifApplicationAccepted": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "notifApplicationRejected": "Lamaranmu di {title} belum diterima.",
+  "@notifApplicationRejected": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "notifWageOffer": "Ada tawaran upah {amount}.",
+  "@notifWageOffer": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "notifQrisReady": "Slot {title} sudah penuh. Bayar upah lewat QRIS.",
+  "@notifQrisReady": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "notifPaymentPaid": "Upah {title} sudah dibayar dan aman.",
+  "@notifPaymentPaid": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "notifJobCancelled": "Lowongan {title} dibatalkan.",
+  "@notifJobCancelled": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "notifWorkDone": "Pekerjaan {title} selesai. Jangan lupa beri ulasan.",
+  "@notifWorkDone": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "notifWageReleased": "Upah {amount} dari {title} masuk saldo.",
+  "@notifWageReleased": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      },
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "notifWageRefunded": "Uang {amount} dari {title} kembali ke saldo.",
+  "@notifWageRefunded": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      },
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "notifNoShowClaimed": "Pemberi kerja {title} bilang kamu tidak hadir. Bantah dalam 24 jam kalau kamu hadir.",
+  "@notifNoShowClaimed": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "notifReminder": "Tekan Pekerjaan Selesai untuk {title}. Upah otomatis cair dalam {hours} jam.",
+  "@notifReminder": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      },
+      "hours": {
+        "type": "int"
+      }
+    }
+  },
+  "adminBirthDate": "Lahir {date}",
+  "@adminBirthDate": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "adminReportLine": "{reporter} melaporkan {target}",
+  "@adminReportLine": {
+    "placeholders": {
+      "reporter": {
+        "type": "String"
+      },
+      "target": {
+        "type": "String"
+      }
+    }
+  },
+  "adminClaimLine": "{employer} bilang {worker} tidak hadir",
+  "@adminClaimLine": {
+    "placeholders": {
+      "employer": {
+        "type": "String"
+      },
+      "worker": {
+        "type": "String"
+      }
+    }
+  },
+  "mapTitle": "Pilih titik kerja",
+  "mapHint": "Ketuk peta di lokasi kerja.",
+  "mapUse": "Pakai titik ini",
+  "mapPick": "Pilih di peta",
+  "mapUseCurrent": "Pilih lokasi saat ini",
+  "mapAttribution": "© OpenStreetMap contributors",
+  "chatWaiting": "Menunggu sinyal: \"{text}\"",
+  "@chatWaiting": {
+    "placeholders": {
+      "text": {
+        "type": "String"
+      }
+    }
+  },
+  "inviteTitle": "Undangan kerja",
+  "inviteIntro": "Pemberi kerja mencari pekerja yang cocok denganmu. Kamu hanya ikut kalau menekan Terima.",
+  "inviteEmpty": "Belum ada undangan.",
+  "inviteAccept": "Terima",
+  "inviteNegotiate": "Nego upah",
+  "inviteReject": "Tolak",
+  "inviteRejectTitle": "Tolak undangan {title}?",
+  "@inviteRejectTitle": {
+    "placeholders": {
+      "title": {"type": "String"}
+    }
+  },
+  "inviteRejectBody": "Undangan ini akan hilang dari daftar dan tidak bisa dibuka lagi.",
+  "inviteAcceptedMoved": "Undangan diterima. Pekerjaan ini sekarang ada di Lamaranku.",
+  "inviteDetail": "Lihat detail",
+  "inviteStatusSent": "Terkirim",
+  "inviteStatusSeen": "Dilihat",
+  "inviteStatusAccepted": "Diterima",
+  "inviteStatusRejected": "Ditolak",
+  "inviteSectionTitle": "Cari pekerja otomatis",
+  "inviteSectionIntro": "UpahGo mengundang pekerja yang paling cocok dan dekat, bertahap sampai slot penuh.",
+  "inviteSectionOn": "Undangan sedang dikirim bertahap.",
+  "inviteStart": "Cari pekerja otomatis",
+  "inviteNoneYet": "Belum ada pekerja yang cocok. Undangan berikutnya dikirim otomatis.",
+  "inviteAcceptSetting": "Terima undangan kerja otomatis",
+  "inviteAcceptSettingHint": "Pemberi kerja bisa mengundangmu ke lowongan yang cocok.",
+  "postSubmitAndFind": "Posting dan cari pekerja",
+  "wageBelow": "Di bawah kisaran",
+  "wageFair": "Wajar",
+  "wageAbove": "Di atas kisaran",
+  "cvAiButton": "Rapikan dengan AI",
+  "cvAiWorking": "AI sedang menyusun…",
+  "cvAiLabel": "Disusun AI dari datamu. Periksa dan ubah kalau ada yang kurang pas.",
+  "cvAiUnavailable": "AI sedang tidak tersedia. CV biasa tetap bisa dikirim.",
+  "cvAiConsentTitle": "Boleh datamu diproses AI?",
+  "cvAiConsentBody": "Data profilmu dikirim ke layanan AI untuk menyusun teks. AI hanya memakai data yang kamu isi.",
+  "portfolioTitle": "Portofolio",
+  "portfolioVerified": "Terverifikasi UpahGo",
+  "portfolioVerifiedNote": "Pekerjaan ini selesai lewat UpahGo, jadi isinya tidak bisa diubah. Kamu tetap bisa menambah foto.",
+  "portfolioPdfFooter": "Dibuat dengan UpahGo",
+  "portfolioPdfFailed": "PDF belum berhasil dibuat. Coba lagi.",
+  "cvPdfButton": "Unduh CV (PDF)",
+  "cvViewButton": "Lihat CV",
+  "cvPortfolioTitle": "Foto hasil kerja",
+  "cvDownload": "Unduh PDF",
+  "cvAtsAbout": "Ringkasan Profil",
+  "cvAtsSkills": "Keahlian",
+  "cvAtsExperience": "Pengalaman Kerja",
+  "cvAtsEducation": "Pendidikan Terakhir",
+  "cvAtsCertifications": "Sertifikasi",
+  "adminNotAdmin": "Akun ini bukan akun admin. Masuk dengan nomor admin.",
+  "portfolioView": "Lihat",
+  "portfolioPickHint": "Centang proyek yang mau dimasukkan ke portofolio, lalu lihat atau unduh PDF-nya.",
+  "portfolioPick": "Masukkan {title} ke PDF",
+  "@portfolioPick": {
+    "placeholders": {
+      "title": {"type": "String"}
+    }
+  },
+  "portfolioAdd": "Tambah proyek",
+  "portfolioEmpty": "Belum ada proyek. Tambahkan pekerjaan yang pernah kamu lakukan.",
+  "portfolioMaking": "Membuat PDF…",
+  "portfolioAiUnavailable": "AI sedang tidak tersedia. Isi kolom di bawah secara manual.",
+  "portfolioPhotoWarnTitle": "Sebelum menambah foto",
+  "portfolioPhotoWarnBody": "Jangan pakai foto yang menampilkan wajah orang lain, KTP, alamat, atau data pribadi lain.",
+  "portfolioDelete": "Hapus proyek",
+  "portfolioStory": "Ceritakan pekerjaan ini, lalu biarkan AI mengisi kolomnya. Atau isi langsung.",
+  "portfolioAiButton": "Isi dengan AI",
+  "portfolioFieldTitle": "Judul proyek",
+  "portfolioFieldMonths": "Lama kerja (bulan)",
+  "portfolioAddPhotos": "Tambah foto",
+  "portfolioFaceChecking": "Memeriksa foto…",
+  "portfolioFaceWarnTitle": "Foto ini menampilkan wajah",
+  "portfolioFaceWarnBody": "Ada wajah di {count} foto. Pastikan itu wajahmu, bukan orang lain. Jangan unggah foto KTP, alamat, atau data pribadi.",
+  "@portfolioFaceWarnBody": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "portfolioFaceKeep": "Pakai tetap",
+  "portfolioFaceRemove": "Buang foto",
+  "portfolioSave": "Simpan proyek",
+  "inviteAcceptTitle": "Terima undangan {title}?",
+  "@inviteAcceptTitle": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "inviteAcceptBody": "Kamu langsung masuk ke lowongan ini dengan upah {amount} per orang.",
+  "@inviteAcceptBody": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "inviteWave": "Gelombang {wave}",
+  "@inviteWave": {
+    "placeholders": {
+      "wave": {
+        "type": "int"
+      }
+    }
+  },
+  "wageRangeHint": "Kisaran wajar per hari di sini {low}–{high} (median {median}), dari {count} pekerjaan selesai.",
+  "@wageRangeHint": {
+    "placeholders": {
+      "low": {
+        "type": "String"
+      },
+      "high": {
+        "type": "String"
+      },
+      "median": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "wageBasis": "Kisaran per hari {low}–{high}, dari {count} pekerjaan selesai di wilayah ini.",
+  "@wageBasis": {
+    "placeholders": {
+      "low": {
+        "type": "String"
+      },
+      "high": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "portfolioPhotos": "{count} foto",
+  "@portfolioPhotos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "portfolioMakePdf": "Unduh PDF ({count})",
+  "@portfolioMakePdf": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "portfolioRole": "Peran: {role}.",
+  "@portfolioRole": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "notifInvitation": "Kamu diundang ke {title} ({amount}).",
+  "@notifInvitation": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "notifJobMatch": "Lowongan baru yang sangat cocok: {title}.",
+  "@notifJobMatch": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "selfieStepLook": "Langkah 1 dari 2: tatap kamera, mata terbuka.",
+  "selfieStepSmile": "Langkah 2 dari 2: foto lagi sambil tersenyum.",
+  "selfieTakeLook": "Foto wajah",
+  "selfieTakeSmile": "Foto sambil senyum & kirim",
+  "selfieRestart": "Ulangi dari awal",
+  "selfieNoFace": "Wajah tidak terlihat. Cari tempat terang, lalu coba lagi.",
+  "selfieManyFaces": "Ada lebih dari satu wajah. Foto sendirian saja.",
+  "selfieEyesClosed": "Mata terlihat tertutup. Buka mata, lalu coba lagi.",
+  "selfieNoSmile": "Senyum belum terlihat. Coba lagi sambil tersenyum lebar.",
+  "selfieCheckFailed": "Wajah belum bisa diperiksa. Coba lagi.",
+  "ktpNoFace": "Foto wajah di KTP tidak terlihat. Foto ulang KTP-mu.",
+  "ktpRetake": "Foto ulang KTP",
+  "voiceRecord": "Kirim pesan suara",
+  "voiceRecording": "Merekam…",
+  "voiceMicDenied": "Izin mikrofon ditolak. Aktifkan di pengaturan HP.",
+  "voiceMessage": "Pesan suara",
+  "voicePlay": "Putar pesan suara",
+  "voicePause": "Jeda",
+  "voiceUnavailable": "Pesan suara belum bisa diputar. Coba lagi.",
+  "liveTitle": "Ngobrol dengan AI",
+  "liveListening": "Mendengarkan…",
+  "liveAiSpeaking": "AI bicara…",
+  "liveConnecting": "Menyambungkan…",
+  "liveDone": "Selesai",
+  "liveTypeInstead": "Ketik saja",
+  "liveUseHeard": "Pakai yang sudah terdengar",
+  "liveNothingHeard": "Belum ada yang terdengar. Coba bicara lagi.",
+  "liveUnavailable": "Ngobrol suara sedang tidak bisa. Coba lagi atau ketik saja.",
+  "liveMicDenied": "Izinkan mikrofon untuk ngobrol, atau ketik saja.",
+  "liveDailyLimit": "Batas ngobrol hari ini habis. Ketik saja, ya.",
+  "liveStart": "Ngobrol dengan AI",
+  "liveVoiceConsentBody": "Suaramu dikirim ke Google Gemini supaya AI bisa paham. UpahGo tidak menyimpan rekaman suaramu. Google dapat memakai data ini sesuai ketentuannya.",
+  "liveYouSaid": "Kamu: {text}",
+  "@liveYouSaid": {
+    "placeholders": {
+      "text": {
+        "type": "String"
+      }
+    }
+  },
+  "fieldWorkMode": "Cara kerja",
+  "workModeOnsite": "Di lokasi",
+  "workModeOnline": "Online",
+  "workModeHybrid": "Hybrid",
+  "workModeOnlineNote": "Kerja online: cukup isi kecamatan atau kota.",
+  "jobPhotoAdd": "Tambah foto (tidak wajib)",
+  "jobPhotoChange": "Ganti foto",
+  "jobPhotoRemove": "Hapus foto",
+  "jobPhotoNote": "Foto tempat atau alat kerja. Jangan foto wajah orang atau nomor rumah.",
+  "jobPhotoFailed": "Foto belum terkirim. Coba lagi atau hapus fotonya.",
+  "jobPhotoLabel": "Foto pekerjaan",
+  "jobPhotoRemoveOne": "Hapus foto ini",
+  "jobPhotoCount": "{current}/{total}",
+  "@jobPhotoCount": {
+    "placeholders": {
+      "current": {"type": "int"},
+      "total": {"type": "int"}
+    }
+  },
+  "commonBack": "Kembali",
+  "jobShare": "Bagikan",
+  "jobShareText": "Lowongan di UpahGo: {title}\nUpah {wage}\n{place} · {dates}\nCari \"{title}\" di aplikasi UpahGo.",
+  "@jobShareText": {
+    "placeholders": {
+      "title": {"type": "String"},
+      "wage": {"type": "String"},
+      "place": {"type": "String"},
+      "dates": {"type": "String"}
+    }
+  },
+  "brandName": "UpahGo",
+  "homeSearchHint": "Cari Pekerjaan",
+  "matchExperienceTag": "Sesuai pengalamanmu",
+  "matchSkillTag": "Sesuai keahlianmu",
+  "jobMore": "Lainnya",
+  "reportThisJob": "Laporkan lowongan ini",
+  "helpNeed": "Butuh bantuan?",
+  "helpTitle": "Bantuan",
+  "helpNoFee": "Lowongan asli tidak pernah minta uang dari pelamar. Kalau diminta bayar, laporkan.",
+  "helpChat": "Bicara dengan pemberi kerja lewat Chat di aplikasi. Nomor HP tidak pernah dibagikan.",
+  "helpWage": "Upah dibayar ke UpahGo dulu, lalu dicairkan ke kamu setelah kerja selesai.",
+  "posterViewProfile": "Lihat profil",
+  "posterRatingLabel": "Penilaian",
+  "posterJobsLabel": "Pekerjaan diposting",
+  "posterReviews": "Ulasan",
+  "posterProfileTitle": "Profil {name}",
+  "@posterProfileTitle": {"placeholders": {"name": {"type": "String"}}},
+  "activeNow": "Aktif baru saja",
+  "posterNoRating": "-",
+  "activeMinutes": "Aktif {n} menit yang lalu",
+  "@activeMinutes": {"placeholders": {"n": {"type": "int"}}},
+  "activeHours": "Aktif {n} jam yang lalu",
+  "@activeHours": {"placeholders": {"n": {"type": "int"}}},
+  "activeDays": "Aktif {n} hari yang lalu",
+  "@activeDays": {"placeholders": {"n": {"type": "int"}}},
+  "posterRating": "{rating}/5",
+  "@posterRating": {"placeholders": {"rating": {"type": "String"}}},
+  "suggestTitle": "Pekerja paling cocok",
+  "suggestIntro": "Diurutkan dari CV dan portofolio yang paling sesuai. Undangan dikirim otomatis ke yang teratas. Pekerja tetap memilih Terima atau Tolak.",
+  "suggestEmpty": "Belum ada pekerja yang cocok di sekitar lokasi. UpahGo terus mencari dan mengundang otomatis.",
+  "suggestInvite": "Undang",
+  "suggestInvited": "Diundang",
+  "suggestHeld": "Lowongan sedang dicek admin. Undangan dikirim setelah disetujui.",
+  "suggestDone": "Selesai",
+  "suggestScore": "Skor {score}",
+  "@suggestScore": {"placeholders": {"score": {"type": "int"}}},
+  "suggestExperience": "Pengalaman: {titles}",
+  "@suggestExperience": {"placeholders": {"titles": {"type": "String"}}},
+  "errInviteLimit": "Pekerja ini sudah menerima banyak undangan hari ini.",
+  "portfolioFieldStart": "Mulai",
+  "portfolioFieldEnd": "Selesai",
+  "portfolioPickMonth": "Pilih bulan",
+  "portfolioPresent": "sekarang",
+  "portfolioDatesWrong": "Bulan selesai tidak boleh sebelum bulan mulai.",
+  "portfolioClearDate": "Hapus tanggal",
+  "portfolioPdfExperiences": "Pengalaman kerja",
+  "portfolioPdfAbout": "Tentang saya",
+  "portfolioPdfRating": "Rating {rating} dari {count} ulasan",
+  "@portfolioPdfRating": {"placeholders": {"rating": {"type": "String"}, "count": {"type": "int"}}},
+  "portfolioPdfDone": "{count} pekerjaan selesai di UpahGo",
+  "@portfolioPdfDone": {"placeholders": {"count": {"type": "int"}}},
+  "filterCategory": "Kategori",
+  "filterAllCategories": "Semua kategori",
+  "greenJobLabel": "Pekerjaan Hijau",
+  "filterJobType": "Jenis",
+  "filterAllJobTypes": "Semua jenis",
+  "radiusShort": "{km} km",
+  "@radiusShort": {"placeholders": {"km": {"type": "int"}}},
+  "homeJobCount": "{count} lowongan",
+  "@homeJobCount": {"placeholders": {"count": {"type": "int"}}},
+  "homeFitFirst": "Yang cocok dengan profilmu ada paling atas",
+  "workFilterTooltip": "Saring menurut status",
+  "workNewApplicantsDot": "Ada pelamar baru",
+  "workInvitesWaiting": "Undangan, {count} menunggu jawaban",
+  "@workInvitesWaiting": {"placeholders": {"count": {"type": "int"}}},
+  "workNewApplicants": "{count} pelamar baru",
+  "@workNewApplicants": {"placeholders": {"count": {"type": "int"}}},
+  "profileSectionAccount": "Akun",
+  "profileSectionWork": "Preferensi kerja",
+  "profileSectionOther": "Lainnya",
+  "myDataHint": "Lihat dan ubah profilmu",
+  "portfolioUse": "Lihat / Unduh ({count})",
+  "@portfolioUse": {"placeholders": {"count": {"type": "int"}}},
+  "portfolioViewHint": "Buka portofolio di aplikasi",
+  "portfolioDownloadHint": "Simpan ke HP atau kirim lewat WhatsApp",
+  "suggestAllInvited": "Semua pekerja yang cocok sudah diundang. Yang menerima akan muncul di daftar pelamar.",
+  "suggestSent": "Undangan terkirim ke {name}",
+  "@suggestSent": {"placeholders": {"name": {"type": "String"}}},
+  "inviteSentCount": "Undangan sudah terkirim. {count} pekerja belum menjawab.",
+  "@inviteSentCount": {"placeholders": {"count": {"type": "int"}}},
+  "chatRoleEmployer": "Lowonganmu",
+  "chatRoleWorker": "Lamaranmu",
+  "chatPickJob": "Chat dengan {name}",
+  "@chatPickJob": {"placeholders": {"name": {"type": "String"}}},
+  "chatJobsCount": "{count} pekerjaan, ketuk untuk memilih",
+  "@chatJobsCount": {"placeholders": {"count": {"type": "int"}}},
+  "withdrawConfirmTitle": "Batalkan lamaran?",
+  "withdrawConfirmBody": "Lamaranmu untuk \"{job}\" akan dibatalkan dan pemberi kerja tidak bisa memilihmu lagi.",
+  "@withdrawConfirmBody": {"placeholders": {"job": {"type": "String"}}},
+  "withdrawKeep": "Tidak jadi",
+  "applicantsSlots": "{count} pelamar · {filled}/{total} diterima",
+  "@applicantsSlots": {"placeholders": {"count": {"type": "int"}, "filled": {"type": "int"}, "total": {"type": "int"}}},
+  "orderTooltip": "Urutkan pelamar",
+  "payTotalButton": "Bayar {amount}",
+  "@payTotalButton": {"placeholders": {"amount": {"type": "String"}}},
+  "cvAiShort": "Rapikan AI",
+  "cvSummaryHint": "Ceritakan singkat tentang dirimu",
+  "cvEducationSection": "Pendidikan & sertifikat",
+  "cvForJob": "Untuk lowongan: {job}",
+  "@cvForJob": {"placeholders": {"job": {"type": "String"}}},
+  "perWorkerShort": " /orang",
+  "homeJobsTitle": "Lowongan",
+  "filterAllStatus": "Semua status",
+  "workAppliedCount": "{count} lamaran",
+  "@workAppliedCount": {"placeholders": {"count": {"type": "int"}}},
+  "workPostedCount": "{count} lowongan",
+  "@workPostedCount": {"placeholders": {"count": {"type": "int"}}},
+  "profileStatRating": "Rating",
+  "profileStatReviews": "Ulasan",
+  "profileStatDone": "Selesai",
+  "walletHistoryShort": "Riwayat",
+  "reviewHiddenUntil": "Belum terlihat orang lain sampai dia menilai balik, paling lambat {date}",
+  "@reviewHiddenUntil": {"placeholders": {"date": {"type": "String"}}},
+  "reviewsCount": "{count} ulasan",
+  "@reviewsCount": {"placeholders": {"count": {"type": "int"}}},
+  "reviewsForMe": "Untukku",
+  "reviewsByMe": "Dariku",
+  "reviewsByMeEmpty": "Kamu belum menulis ulasan.",
+  "homeHello": "Halo!",
+  "homeHelloName": "Halo, {name}",
+  "@homeHelloName": {"placeholders": {"name": {"type": "String"}}},
+  "homeGreetingSub": "Cari kerja dekat rumahmu",
+  "homePostedShort": "Lowongan",
+  "chatNoMessagesYet": "Belum ada pesan",
+  "chatVoicePreview": "Pesan suara",
+  "chatOfferPreview": "Tawaran upah {amount}",
+  "@chatOfferPreview": {"placeholders": {"amount": {"type": "String"}}},
+  "chatYou": "Kamu: {text}",
+  "@chatYou": {"placeholders": {"text": {"type": "String"}}},
+  "myDataAboutSection": "Tentang aku",
+    "myDataWorkSection": "Keahlian dan pengalaman",
+  "adminTabActivity": "Aktivitas",
+  "adminTabAllJobs": "Semua lowongan",
+  "adminTabChats": "Chat",
+  "adminTabMoney": "Transaksi",
+  "adminTabReviews": "Ulasan",
+  "adminTabModeration": "Moderasi",
+  "adminGroupMonitor": "Pantau",
+  "adminGroupAction": "Tindak lanjut",
+  "adminSearchJobs": "Cari judul, pemberi kerja, atau wilayah",
+  "adminNothingYet": "Belum ada data.",
+  "adminActUserJoined": "{name} mendaftar",
+  "@adminActUserJoined": {"placeholders": {"name": {"type": "String"}}},
+  "adminActJobPosted": "{name} memasang lowongan",
+  "@adminActJobPosted": {"placeholders": {"name": {"type": "String"}}},
+  "adminActApplication": "{name} melamar",
+  "@adminActApplication": {"placeholders": {"name": {"type": "String"}}},
+  "adminActPaymentPaid": "{name} membayar upah",
+  "@adminActPaymentPaid": {"placeholders": {"name": {"type": "String"}}},
+  "adminActWorkDone": "{name} menyelesaikan pekerjaan",
+  "@adminActWorkDone": {"placeholders": {"name": {"type": "String"}}},
+  "adminActReview": "{name} memberi ulasan",
+  "@adminActReview": {"placeholders": {"name": {"type": "String"}}},
+  "adminActReport": "{name} membuat laporan",
+  "@adminActReport": {"placeholders": {"name": {"type": "String"}}},
+  "adminActPayout": "{name} menarik saldo",
+  "@adminActPayout": {"placeholders": {"name": {"type": "String"}}},
+  "adminJobPoster": "Oleh {name}",
+  "@adminJobPoster": {"placeholders": {"name": {"type": "String"}}},
+  "adminJobApplicants": "{applicants} pelamar, {accepted}/{needed} diterima",
+  "@adminJobApplicants": {"placeholders": {"applicants": {"type": "int"}, "accepted": {"type": "int"}, "needed": {"type": "int"}}},
+  "adminJobPayment": "Pembayaran",
+  "adminJobNoPayment": "Belum ada pembayaran",
+  "adminJobApplicantsTitle": "Pelamar",
+  "adminJobChatsTitle": "Chat",
+  "adminPaymentPending": "Menunggu",
+  "adminPaymentPaid": "Lunas",
+  "adminPaymentExpired": "Kedaluwarsa",
+  "adminPaymentRefunded": "Dikembalikan",
+  "adminAppSubmitted": "Melamar",
+  "adminAppAccepted": "Diterima",
+  "adminAppRejected": "Ditolak",
+  "adminAppWithdrawn": "Dibatalkan",
+  "adminChatBetween": "{employer} dan {worker}",
+  "@adminChatBetween": {"placeholders": {"employer": {"type": "String"}, "worker": {"type": "String"}}},
+  "adminChatCount": "{count} pesan",
+  "@adminChatCount": {"placeholders": {"count": {"type": "int"}}},
+  "adminChatOffer": "Nego upah {amount}",
+  "@adminChatOffer": {"placeholders": {"amount": {"type": "String"}}},
+  "adminMoneyPayment": "Bayar QRIS",
+  "adminReviewFor": "{from} untuk {to}",
+  "@adminReviewFor": {"placeholders": {"from": {"type": "String"}, "to": {"type": "String"}}},
+  "adminReviewHidden": "Belum tampil"
+}
