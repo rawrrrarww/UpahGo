@@ -2,8 +2,6 @@
 
 Aplikasi Android (Flutter) yang mempertemukan pekerja informal dengan pekerjaan di sekitarnya. Upah dibayar di depan lewat QRIS dan ditahan sampai pekerjaan selesai.
 
-Fitur dan aturan bisnis ada di [docs/PRD_UpahGo.pdf](docs/PRD_UpahGo.pdf).
-
 ## Yang perlu dipasang
 
 | Alat | Versi yang dipakai | Catatan |
